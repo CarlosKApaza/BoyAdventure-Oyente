@@ -8,6 +8,8 @@
 
 class AObstaculo;
 class AObstaculoPiso;
+class APisoLento;
+class APisoCongelador;
 
 UCLASS(minimalapi)
 class AMyProjectGameMode : public AGameModeBase
@@ -19,6 +21,8 @@ public:
 
 	AObstaculo* obstaculo1;
 	AObstaculoPiso* obstaculo2;
+	APisoLento* obstaculo3;
+	APisoCongelador* obstaculo4;
 
 	UPROPERTY()
 	TArray <AObstaculo*> listaObstaculos;

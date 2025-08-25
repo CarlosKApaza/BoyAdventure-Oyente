@@ -29,10 +29,10 @@ AObstaculo::AObstaculo()
 
 }
 
-void AObstaculo::Activarse()
-{
-	// no hace nada aun 
-}
+//void AObstaculo::Activarse()
+//{
+//	// no hace nada aun 
+//}
 
 void AObstaculo::Destruirse()
 {

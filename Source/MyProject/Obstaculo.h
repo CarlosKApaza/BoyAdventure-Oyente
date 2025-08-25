@@ -54,7 +54,8 @@ public:
 
 public:
 	// Metodos de la clase
-	virtual void Activarse();
+	virtual void Activarse() PURE_VIRTUAL(APisoBase::Activarse, );
+
 	void Destruirse();
 	void Colisionar();
 	

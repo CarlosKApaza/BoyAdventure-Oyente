@@ -7,6 +7,8 @@
 //---------------------------------------------------
 #include "Obstaculo.h"
 #include "ObstaculoPiso.h"
+#include "PisoLento.h"
+#include "PisoCongelador.h"
 
 AMyProjectGameMode::AMyProjectGameMode()
 {
@@ -35,7 +37,7 @@ void AMyProjectGameMode::BeginPlay()
 	SpawnParams.SpawnCollisionHandlingOverride = ESpawnActorCollisionHandlingMethod::AlwaysSpawn;
 
 	// Creamos 10 obstaculos y los añadimos a la lista
-	for (int i = 0; i < 5; i++)
+	for (int i = 0; i < 2; i++)
 	{
 
 		// usamos GetWorld para obtener el mundo actual y SpawnActor para crear el obstaculo
@@ -50,4 +52,9 @@ void AMyProjectGameMode::BeginPlay()
 	// spawn del obstaculo de piso
 	obstaculo2 = GetWorld()->SpawnActor<AObstaculoPiso>(AObstaculoPiso::StaticClass(), FVector(-1120.0f, -210.0f, 140.0f), FRotator(0.0f, 0.0f, 0.0f), SpawnParams);
 
+	// spawn del obstaculo piso lento
+	obstaculo3 = GetWorld()->SpawnActor<APisoLento>(APisoLento::StaticClass(), FVector(-1380.0f, 700.0f, 50.0f), FRotator(0.0f, 0.0f, 0.0f), SpawnParams);
+
+	// spawn del obstaculo piso congelador
+	obstaculo4 = GetWorld()->SpawnActor<APisoCongelador>(APisoCongelador::StaticClass(), FVector(320.0f, 870.0f, 460.0f), FRotator(0.0f, 0.0f, 0.0f), SpawnParams);
 }

@@ -3,7 +3,7 @@
   <ItemGroup>
     <None Include="..\..\MyProject.uproject" />
     <Filter Include="Source">
-      <UniqueIdentifier>{37DF3ED7-AB9C-49BC-8146-530294C62DDC}</UniqueIdentifier>
+      <UniqueIdentifier>{872DE4EB-F593-48BC-B1F8-E9310E35E2EB}</UniqueIdentifier>
     </Filter>
     <None Include="..\..\Source\MyProject.Target.cs">
       <Filter>Source</Filter>
@@ -11,8 +11,10 @@
     <None Include="..\..\Source\MyProjectEditor.Target.cs">
       <Filter>Source</Filter>
     </None>
+    <None Include="..\..\.gitattributes" />
+    <None Include="..\..\.gitignore" />
     <Filter Include="Config">
-      <UniqueIdentifier>{63622119-C5F1-4D66-9D6E-88150D625F00}</UniqueIdentifier>
+      <UniqueIdentifier>{2C9CEF15-22E8-4285-97BB-7921844BEF34}</UniqueIdentifier>
     </Filter>
     <None Include="..\..\Config\DefaultEditor.ini">
       <Filter>Config</Filter>
@@ -30,7 +32,7 @@
       <Filter>Config</Filter>
     </None>
     <Filter Include="Source\MyProject">
-      <UniqueIdentifier>{193EA58D-B3A1-47A2-A6A0-BABA17F77FD1}</UniqueIdentifier>
+      <UniqueIdentifier>{0C845174-4458-4D92-A9D1-54A6ACA80D2D}</UniqueIdentifier>
     </Filter>
     <None Include="..\..\Source\MyProject\MyProject.Build.cs">
       <Filter>Source\MyProject</Filter>
@@ -63,6 +65,18 @@
       <Filter>Source\MyProject</Filter>
     </ClCompile>
     <ClInclude Include="..\..\Source\MyProject\ObstaculoPiso.h">
+      <Filter>Source\MyProject</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\MyProject\PisoCongelador.cpp">
+      <Filter>Source\MyProject</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\MyProject\PisoCongelador.h">
+      <Filter>Source\MyProject</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\MyProject\PisoLento.cpp">
+      <Filter>Source\MyProject</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\MyProject\PisoLento.h">
       <Filter>Source\MyProject</Filter>
     </ClInclude>
   </ItemGroup>

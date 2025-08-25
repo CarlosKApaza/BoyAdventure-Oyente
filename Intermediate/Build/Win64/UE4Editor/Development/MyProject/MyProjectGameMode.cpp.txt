@@ -17,3 +17,7 @@ C:\Cdkav04\3er Semestre\sis457 - oyente\MyProject\Source\MyProject\Obstaculo.h
 C:\Cdkav04\3er Semestre\sis457 - oyente\MyProject\Intermediate\Build\Win64\UE4Editor\Inc\MyProject\Obstaculo.generated.h
 C:\Cdkav04\3er Semestre\sis457 - oyente\MyProject\Source\MyProject\ObstaculoPiso.h
 C:\Cdkav04\3er Semestre\sis457 - oyente\MyProject\Intermediate\Build\Win64\UE4Editor\Inc\MyProject\ObstaculoPiso.generated.h
+C:\Cdkav04\3er Semestre\sis457 - oyente\MyProject\Source\MyProject\PisoLento.h
+C:\Cdkav04\3er Semestre\sis457 - oyente\MyProject\Intermediate\Build\Win64\UE4Editor\Inc\MyProject\PisoLento.generated.h
+C:\Cdkav04\3er Semestre\sis457 - oyente\MyProject\Source\MyProject\PisoCongelador.h
+C:\Cdkav04\3er Semestre\sis457 - oyente\MyProject\Intermediate\Build\Win64\UE4Editor\Inc\MyProject\PisoCongelador.generated.h
