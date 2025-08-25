@@ -1,0 +1,53 @@
+// Copyright Epic Games, Inc. All Rights Reserved.
+
+#include "MyProjectGameMode.h"
+#include "MyProjectCharacter.h"
+#include "UObject/ConstructorHelpers.h"
+
+//---------------------------------------------------
+#include "Obstaculo.h"
+#include "ObstaculoPiso.h"
+
+AMyProjectGameMode::AMyProjectGameMode()
+{
+	
+	static ConstructorHelpers::FClassFinder<APawn> PlayerPawnBPClass(TEXT("/Game/ThirdPersonCPP/Blueprints/ThirdPersonCharacter"));
+	if (PlayerPawnBPClass.Class != NULL)
+	{
+		DefaultPawnClass = PlayerPawnBPClass.Class;
+
+		// inicializamos el puntero a obstaculo1 para que no apunte a cualquier lado
+		obstaculo1 = nullptr;
+	}
+}
+
+void AMyProjectGameMode::BeginPlay()
+{
+	Super::BeginPlay();
+
+	// Rotacion del obstaculo y posicion inicial del primer obstaculo
+	FRotator rotacionObstaculo = FRotator(0.0f, 90.0f, 0.0f);
+	FVector posicionObstaculo = FVector(-200.0f, -800.0f, 90.0f);
+
+	// Parametros de spawn de obstaculo
+	FActorSpawnParameters SpawnParams;
+	SpawnParams.Owner = this; // El owner del obstaculo es 
+	SpawnParams.SpawnCollisionHandlingOverride = ESpawnActorCollisionHandlingMethod::AlwaysSpawn;
+
+	// Creamos 10 obstaculos y los añadimos a la lista
+	for (int i = 0; i < 5; i++)
+	{
+
+		// usamos GetWorld para obtener el mundo actual y SpawnActor para crear el obstaculo
+		obstaculo1 = GetWorld()->SpawnActor<AObstaculo>(AObstaculo::StaticClass(), posicionObstaculo, rotacionObstaculo, 
+			SpawnParams);
+		if (obstaculo1) // por seguridad 
+		{
+			listaObstaculos.Add(obstaculo1); // añadimos el obstaculo a la lista
+		}
+		posicionObstaculo.Y += 700.0f; // incrementamos la posicion Y para el siguiente obstaculo
+	}
+	// spawn del obstaculo de piso
+	obstaculo2 = GetWorld()->SpawnActor<AObstaculoPiso>(AObstaculoPiso::StaticClass(), FVector(-1120.0f, -210.0f, 140.0f), FRotator(0.0f, 0.0f, 0.0f), SpawnParams);
+
+}
