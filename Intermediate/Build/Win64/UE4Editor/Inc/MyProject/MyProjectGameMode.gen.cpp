@@ -56,7 +56,9 @@ void EmptyLinkFunctionForGeneratedCodeMyProjectGameMode() {}
 	const UE4CodeGen_Private::FObjectPropertyParams Z_Construct_UClass_AMyProjectGameMode_Statics::NewProp_listaObstaculos_Inner = { "listaObstaculos", nullptr, (EPropertyFlags)0x0000000000000000, UE4CodeGen_Private::EPropertyGenFlags::Object, RF_Public|RF_Transient|RF_MarkAsNative, 1, 0, Z_Construct_UClass_AObstaculo_NoRegister, METADATA_PARAMS(nullptr, 0) };
 #if WITH_METADATA
 	const UE4CodeGen_Private::FMetaDataPairParam Z_Construct_UClass_AMyProjectGameMode_Statics::NewProp_listaObstaculos_MetaData[] = {
+		{ "Comment", "// TArray es un contenedor dinamico similar a vector en C++\n// TArray <TipoDeDato> nombreContenedor;\n// en este caso el contenedor sera de punteros a objetos de la clase AObstaculo\n" },
 		{ "ModuleRelativePath", "MyProjectGameMode.h" },
+		{ "ToolTip", "TArray es un contenedor dinamico similar a vector en C++\nTArray <TipoDeDato> nombreContenedor;\nen este caso el contenedor sera de punteros a objetos de la clase AObstaculo" },
 	};
 #endif
 	const UE4CodeGen_Private::FArrayPropertyParams Z_Construct_UClass_AMyProjectGameMode_Statics::NewProp_listaObstaculos = { "listaObstaculos", nullptr, (EPropertyFlags)0x0010000000000000, UE4CodeGen_Private::EPropertyGenFlags::Array, RF_Public|RF_Transient|RF_MarkAsNative, 1, STRUCT_OFFSET(AMyProjectGameMode, listaObstaculos), EArrayPropertyFlags::None, METADATA_PARAMS(Z_Construct_UClass_AMyProjectGameMode_Statics::NewProp_listaObstaculos_MetaData, UE_ARRAY_COUNT(Z_Construct_UClass_AMyProjectGameMode_Statics::NewProp_listaObstaculos_MetaData)) };
@@ -91,7 +93,7 @@ void EmptyLinkFunctionForGeneratedCodeMyProjectGameMode() {}
 		}
 		return OuterClass;
 	}
-	IMPLEMENT_CLASS(AMyProjectGameMode, 1892029242);
+	IMPLEMENT_CLASS(AMyProjectGameMode, 2454102680);
 	template<> MYPROJECT_API UClass* StaticClass<AMyProjectGameMode>()
 	{
 		return AMyProjectGameMode::StaticClass();

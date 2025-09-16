@@ -6,6 +6,8 @@
 #include "PisoLento.h"
 #include "PisoCongelador.generated.h"
 
+
+class AMyProjectCharacter;
 /**
  * 
  */
@@ -15,8 +17,19 @@ class MYPROJECT_API APisoCongelador : public APisoLento
 	GENERATED_BODY()
 public:
 	APisoCongelador();
-	//virtual void Activarse() override;
-	// 
-	// LLaves cerrdas no usar el metodo puro virtual y que compile
-	virtual void Activarse() {}
+
+	virtual void Activarse() override;
+
+	virtual void BeginPlay() override;
+
+	void OnMeshBeginOverlap(UPrimitiveComponent* OverlappedComp, AActor* OtherActor,
+		UPrimitiveComponent* OtherComp, int32 OtherBodyIndex,
+		bool bFromSweep, const FHitResult& SweepResult);
+
+	UFUNCTION()
+	void OnMeshEndOverlap(UPrimitiveComponent* OverlappedComp, AActor* OtherActor,
+		UPrimitiveComponent* OtherComp, int32 OtherBodyIndex);
+
+	UPROPERTY()
+	TMap<ACharacter*, float> VelocidadesOriginales;
 };

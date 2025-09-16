@@ -9,6 +9,8 @@
 #include "ObstaculoPiso.h"
 #include "PisoLento.h"
 #include "PisoCongelador.h"
+//---------------------------------------------------
+#include "Enemigo.h"
 
 AMyProjectGameMode::AMyProjectGameMode()
 {
@@ -31,9 +33,14 @@ void AMyProjectGameMode::BeginPlay()
 	FRotator rotacionObstaculo = FRotator(0.0f, 90.0f, 0.0f);
 	FVector posicionObstaculo = FVector(-200.0f, -800.0f, 90.0f);
 
+	// Direccion para crear al enemigo
+	FVector direccionEnemigo = FVector(-1300.0f, 600.0f, 200.0f);
+	FRotator rotacionEnemigo = FRotator(0.0f, 0.0f, 0.0f);
+
+
 	// Parametros de spawn de obstaculo
 	FActorSpawnParameters SpawnParams;
-	SpawnParams.Owner = this; // El owner del obstaculo es 
+	SpawnParams.Owner = this; // El owner del obstaculo es este GameMode
 	SpawnParams.SpawnCollisionHandlingOverride = ESpawnActorCollisionHandlingMethod::AlwaysSpawn;
 
 	// Creamos 10 obstaculos y los añadimos a la lista
@@ -49,6 +56,19 @@ void AMyProjectGameMode::BeginPlay()
 		}
 		posicionObstaculo.Y += 700.0f; // incrementamos la posicion Y para el siguiente obstaculo
 	}
+
+
+	// Creamos 3 enemigos y los añadimos a la lista
+	for (int i = 0; i < 3; i++)
+	{
+		enemigo1 = GetWorld()->SpawnActor<AEnemigo>(AEnemigo::StaticClass(), direccionEnemigo, rotacionEnemigo, SpawnParams);
+		if (enemigo1) // por seguridad
+		{
+			listaEnemigos.Add(enemigo1); // añadimos el enemigo a la lista
+		}
+		direccionEnemigo.Y -= 400.0f; // decrementamos la posicion Y para el siguiente enemigo
+	}
+
 	// spawn del obstaculo de piso
 	obstaculo2 = GetWorld()->SpawnActor<AObstaculoPiso>(AObstaculoPiso::StaticClass(), FVector(-1120.0f, -210.0f, 140.0f), FRotator(0.0f, 0.0f, 0.0f), SpawnParams);
 

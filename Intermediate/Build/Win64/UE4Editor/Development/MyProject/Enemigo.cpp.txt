@@ -1,0 +1,3 @@
+C:\Cdkav04\3er Semestre\sis457 - oyente\MyProject\Intermediate\Build\Win64\UE4Editor\Development\MyProject\Definitions.MyProject.h
+C:\Cdkav04\3er Semestre\sis457 - oyente\MyProject\Source\MyProject\Enemigo.h
+C:\Cdkav04\3er Semestre\sis457 - oyente\MyProject\Intermediate\Build\Win64\UE4Editor\Inc\MyProject\Enemigo.generated.h

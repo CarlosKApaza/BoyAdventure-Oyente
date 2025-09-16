@@ -8,15 +8,25 @@
 #include "UObject/ScriptMacros.h"
 
 PRAGMA_DISABLE_DEPRECATION_WARNINGS
+class UPrimitiveComponent;
+class AActor;
 #ifdef MYPROJECT_PisoCongelador_generated_h
 #error "PisoCongelador.generated.h already included, missing '#pragma once' in PisoCongelador.h"
 #endif
 #define MYPROJECT_PisoCongelador_generated_h
 
-#define MyProject_Source_MyProject_PisoCongelador_h_15_SPARSE_DATA
-#define MyProject_Source_MyProject_PisoCongelador_h_15_RPC_WRAPPERS
-#define MyProject_Source_MyProject_PisoCongelador_h_15_RPC_WRAPPERS_NO_PURE_DECLS
-#define MyProject_Source_MyProject_PisoCongelador_h_15_INCLASS_NO_PURE_DECLS \
+#define MyProject_Source_MyProject_PisoCongelador_h_17_SPARSE_DATA
+#define MyProject_Source_MyProject_PisoCongelador_h_17_RPC_WRAPPERS \
+ \
+	DECLARE_FUNCTION(execOnMeshEndOverlap);
+
+
+#define MyProject_Source_MyProject_PisoCongelador_h_17_RPC_WRAPPERS_NO_PURE_DECLS \
+ \
+	DECLARE_FUNCTION(execOnMeshEndOverlap);
+
+
+#define MyProject_Source_MyProject_PisoCongelador_h_17_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesAPisoCongelador(); \
 	friend struct Z_Construct_UClass_APisoCongelador_Statics; \
@@ -25,7 +35,7 @@ public: \
 	DECLARE_SERIALIZER(APisoCongelador)
 
 
-#define MyProject_Source_MyProject_PisoCongelador_h_15_INCLASS \
+#define MyProject_Source_MyProject_PisoCongelador_h_17_INCLASS \
 private: \
 	static void StaticRegisterNativesAPisoCongelador(); \
 	friend struct Z_Construct_UClass_APisoCongelador_Statics; \
@@ -34,7 +44,7 @@ public: \
 	DECLARE_SERIALIZER(APisoCongelador)
 
 
-#define MyProject_Source_MyProject_PisoCongelador_h_15_STANDARD_CONSTRUCTORS \
+#define MyProject_Source_MyProject_PisoCongelador_h_17_STANDARD_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	NO_API APisoCongelador(const FObjectInitializer& ObjectInitializer); \
 	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(APisoCongelador) \
@@ -47,7 +57,7 @@ private: \
 public:
 
 
-#define MyProject_Source_MyProject_PisoCongelador_h_15_ENHANCED_CONSTRUCTORS \
+#define MyProject_Source_MyProject_PisoCongelador_h_17_ENHANCED_CONSTRUCTORS \
 private: \
 	/** Private move- and copy-constructors, should never be used */ \
 	NO_API APisoCongelador(APisoCongelador&&); \
@@ -58,28 +68,28 @@ public: \
 	DEFINE_DEFAULT_CONSTRUCTOR_CALL(APisoCongelador)
 
 
-#define MyProject_Source_MyProject_PisoCongelador_h_15_PRIVATE_PROPERTY_OFFSET
-#define MyProject_Source_MyProject_PisoCongelador_h_12_PROLOG
-#define MyProject_Source_MyProject_PisoCongelador_h_15_GENERATED_BODY_LEGACY \
+#define MyProject_Source_MyProject_PisoCongelador_h_17_PRIVATE_PROPERTY_OFFSET
+#define MyProject_Source_MyProject_PisoCongelador_h_14_PROLOG
+#define MyProject_Source_MyProject_PisoCongelador_h_17_GENERATED_BODY_LEGACY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	MyProject_Source_MyProject_PisoCongelador_h_15_PRIVATE_PROPERTY_OFFSET \
-	MyProject_Source_MyProject_PisoCongelador_h_15_SPARSE_DATA \
-	MyProject_Source_MyProject_PisoCongelador_h_15_RPC_WRAPPERS \
-	MyProject_Source_MyProject_PisoCongelador_h_15_INCLASS \
-	MyProject_Source_MyProject_PisoCongelador_h_15_STANDARD_CONSTRUCTORS \
+	MyProject_Source_MyProject_PisoCongelador_h_17_PRIVATE_PROPERTY_OFFSET \
+	MyProject_Source_MyProject_PisoCongelador_h_17_SPARSE_DATA \
+	MyProject_Source_MyProject_PisoCongelador_h_17_RPC_WRAPPERS \
+	MyProject_Source_MyProject_PisoCongelador_h_17_INCLASS \
+	MyProject_Source_MyProject_PisoCongelador_h_17_STANDARD_CONSTRUCTORS \
 public: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
 
-#define MyProject_Source_MyProject_PisoCongelador_h_15_GENERATED_BODY \
+#define MyProject_Source_MyProject_PisoCongelador_h_17_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	MyProject_Source_MyProject_PisoCongelador_h_15_PRIVATE_PROPERTY_OFFSET \
-	MyProject_Source_MyProject_PisoCongelador_h_15_SPARSE_DATA \
-	MyProject_Source_MyProject_PisoCongelador_h_15_RPC_WRAPPERS_NO_PURE_DECLS \
-	MyProject_Source_MyProject_PisoCongelador_h_15_INCLASS_NO_PURE_DECLS \
-	MyProject_Source_MyProject_PisoCongelador_h_15_ENHANCED_CONSTRUCTORS \
+	MyProject_Source_MyProject_PisoCongelador_h_17_PRIVATE_PROPERTY_OFFSET \
+	MyProject_Source_MyProject_PisoCongelador_h_17_SPARSE_DATA \
+	MyProject_Source_MyProject_PisoCongelador_h_17_RPC_WRAPPERS_NO_PURE_DECLS \
+	MyProject_Source_MyProject_PisoCongelador_h_17_INCLASS_NO_PURE_DECLS \
+	MyProject_Source_MyProject_PisoCongelador_h_17_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 

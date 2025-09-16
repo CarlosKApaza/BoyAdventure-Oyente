@@ -6,10 +6,14 @@
 #include "GameFramework/GameModeBase.h"
 #include "MyProjectGameMode.generated.h"
 
+// ---------------------------------------------------
 class AObstaculo;
 class AObstaculoPiso;
 class APisoLento;
 class APisoCongelador;
+
+// ---------------------------------------------------
+class AEnemigo;
 
 UCLASS(minimalapi)
 class AMyProjectGameMode : public AGameModeBase
@@ -24,8 +28,19 @@ public:
 	APisoLento* obstaculo3;
 	APisoCongelador* obstaculo4;
 
+	// Objeto de la clase Enemigo 
+	AEnemigo* enemigo1;
+
+	// CONTENEDORES DE OBJETOS
+
+	// TArray es un contenedor dinamico similar a vector en C++
+	// TArray <TipoDeDato> nombreContenedor;
+	// en este caso el contenedor sera de punteros a objetos de la clase AObstaculo
 	UPROPERTY()
-	TArray <AObstaculo*> listaObstaculos;
+	TArray <AObstaculo*> listaObstaculos; // contenedor para los objetos 
+
+	// Contenedor de Enemigos
+	TArray <AEnemigo*> listaEnemigos;
 
 protected:
 	virtual void BeginPlay() override; 

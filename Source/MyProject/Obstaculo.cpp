@@ -10,6 +10,7 @@ AObstaculo::AObstaculo()
 	// Configura este actor para que llame a Tick() en cada fotograma. Puedes desactivarlo para mejorar el rendimiento si no lo necesitas.
 	PrimaryActorTick.bCanEverTick = true;
 
+	// Crear el componente de malla estática y asignarlo a la variable miembro
 	mallaObstaculo = CreateDefaultSubobject<UStaticMeshComponent>(TEXT("MallaObstaculo"));
 
 	// Usamos la malla como root directamente 
