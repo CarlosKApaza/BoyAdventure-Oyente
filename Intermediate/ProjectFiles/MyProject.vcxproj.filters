@@ -3,7 +3,7 @@
   <ItemGroup>
     <None Include="..\..\MyProject.uproject" />
     <Filter Include="Source">
-      <UniqueIdentifier>{CA611979-FCEE-46B2-85B4-E67CB443A4E2}</UniqueIdentifier>
+      <UniqueIdentifier>{EEF94F3E-28B6-4632-8C3D-26BDB34E4431}</UniqueIdentifier>
     </Filter>
     <None Include="..\..\Source\MyProject.Target.cs">
       <Filter>Source</Filter>
@@ -14,7 +14,7 @@
     <None Include="..\..\.gitattributes" />
     <None Include="..\..\.gitignore" />
     <Filter Include="Config">
-      <UniqueIdentifier>{58B9610D-25EE-4D7C-9511-6F7704D15F8C}</UniqueIdentifier>
+      <UniqueIdentifier>{3C058B1F-D18E-4431-9E06-B03A10E2F996}</UniqueIdentifier>
     </Filter>
     <None Include="..\..\Config\DefaultEditor.ini">
       <Filter>Config</Filter>
@@ -32,12 +32,18 @@
       <Filter>Config</Filter>
     </None>
     <Filter Include="Source\MyProject">
-      <UniqueIdentifier>{61BDD5E8-5992-494B-88E8-8DFF542C2672}</UniqueIdentifier>
+      <UniqueIdentifier>{88C7C05E-54E7-478C-B0B7-1D82996FF116}</UniqueIdentifier>
     </Filter>
     <ClCompile Include="..\..\Source\MyProject\Enemigo.cpp">
       <Filter>Source\MyProject</Filter>
     </ClCompile>
     <ClInclude Include="..\..\Source\MyProject\Enemigo.h">
+      <Filter>Source\MyProject</Filter>
+    </ClInclude>
+    <ClCompile Include="..\..\Source\MyProject\Friend.cpp">
+      <Filter>Source\MyProject</Filter>
+    </ClCompile>
+    <ClInclude Include="..\..\Source\MyProject\Friend.h">
       <Filter>Source\MyProject</Filter>
     </ClInclude>
     <None Include="..\..\Source\MyProject\MyProject.Build.cs">

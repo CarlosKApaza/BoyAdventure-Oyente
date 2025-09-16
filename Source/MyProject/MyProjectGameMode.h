@@ -11,6 +11,7 @@ class AObstaculo;
 class AObstaculoPiso;
 class APisoLento;
 class APisoCongelador;
+class AFriend;
 
 // ---------------------------------------------------
 class AEnemigo;
@@ -24,9 +25,12 @@ public:
 	AMyProjectGameMode();
 
 	AObstaculo* obstaculo1;
+	
+
 	AObstaculoPiso* obstaculo2;
 	APisoLento* obstaculo3;
 	APisoCongelador* obstaculo4;
+	AFriend* friend1;
 
 	// Objeto de la clase Enemigo 
 	AEnemigo* enemigo1;
@@ -41,6 +45,7 @@ public:
 
 	// Contenedor de Enemigos
 	TArray <AEnemigo*> listaEnemigos;
+	TArray <AFriend*> listaFriends; // contenedor para los amigos
 
 protected:
 	virtual void BeginPlay() override; 

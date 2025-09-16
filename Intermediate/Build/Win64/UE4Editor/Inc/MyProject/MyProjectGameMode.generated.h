@@ -13,10 +13,10 @@ PRAGMA_DISABLE_DEPRECATION_WARNINGS
 #endif
 #define MYPROJECT_MyProjectGameMode_generated_h
 
-#define MyProject_Source_MyProject_MyProjectGameMode_h_21_SPARSE_DATA
-#define MyProject_Source_MyProject_MyProjectGameMode_h_21_RPC_WRAPPERS
-#define MyProject_Source_MyProject_MyProjectGameMode_h_21_RPC_WRAPPERS_NO_PURE_DECLS
-#define MyProject_Source_MyProject_MyProjectGameMode_h_21_INCLASS_NO_PURE_DECLS \
+#define MyProject_Source_MyProject_MyProjectGameMode_h_22_SPARSE_DATA
+#define MyProject_Source_MyProject_MyProjectGameMode_h_22_RPC_WRAPPERS
+#define MyProject_Source_MyProject_MyProjectGameMode_h_22_RPC_WRAPPERS_NO_PURE_DECLS
+#define MyProject_Source_MyProject_MyProjectGameMode_h_22_INCLASS_NO_PURE_DECLS \
 private: \
 	static void StaticRegisterNativesAMyProjectGameMode(); \
 	friend struct Z_Construct_UClass_AMyProjectGameMode_Statics; \
@@ -25,7 +25,7 @@ public: \
 	DECLARE_SERIALIZER(AMyProjectGameMode)
 
 
-#define MyProject_Source_MyProject_MyProjectGameMode_h_21_INCLASS \
+#define MyProject_Source_MyProject_MyProjectGameMode_h_22_INCLASS \
 private: \
 	static void StaticRegisterNativesAMyProjectGameMode(); \
 	friend struct Z_Construct_UClass_AMyProjectGameMode_Statics; \
@@ -34,7 +34,7 @@ public: \
 	DECLARE_SERIALIZER(AMyProjectGameMode)
 
 
-#define MyProject_Source_MyProject_MyProjectGameMode_h_21_STANDARD_CONSTRUCTORS \
+#define MyProject_Source_MyProject_MyProjectGameMode_h_22_STANDARD_CONSTRUCTORS \
 	/** Standard constructor, called after all reflected properties have been initialized */ \
 	MYPROJECT_API AMyProjectGameMode(const FObjectInitializer& ObjectInitializer); \
 	DEFINE_DEFAULT_OBJECT_INITIALIZER_CONSTRUCTOR_CALL(AMyProjectGameMode) \
@@ -47,7 +47,7 @@ private: \
 public:
 
 
-#define MyProject_Source_MyProject_MyProjectGameMode_h_21_ENHANCED_CONSTRUCTORS \
+#define MyProject_Source_MyProject_MyProjectGameMode_h_22_ENHANCED_CONSTRUCTORS \
 private: \
 	/** Private move- and copy-constructors, should never be used */ \
 	MYPROJECT_API AMyProjectGameMode(AMyProjectGameMode&&); \
@@ -58,28 +58,28 @@ public: \
 	DEFINE_DEFAULT_CONSTRUCTOR_CALL(AMyProjectGameMode)
 
 
-#define MyProject_Source_MyProject_MyProjectGameMode_h_21_PRIVATE_PROPERTY_OFFSET
-#define MyProject_Source_MyProject_MyProjectGameMode_h_18_PROLOG
-#define MyProject_Source_MyProject_MyProjectGameMode_h_21_GENERATED_BODY_LEGACY \
+#define MyProject_Source_MyProject_MyProjectGameMode_h_22_PRIVATE_PROPERTY_OFFSET
+#define MyProject_Source_MyProject_MyProjectGameMode_h_19_PROLOG
+#define MyProject_Source_MyProject_MyProjectGameMode_h_22_GENERATED_BODY_LEGACY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	MyProject_Source_MyProject_MyProjectGameMode_h_21_PRIVATE_PROPERTY_OFFSET \
-	MyProject_Source_MyProject_MyProjectGameMode_h_21_SPARSE_DATA \
-	MyProject_Source_MyProject_MyProjectGameMode_h_21_RPC_WRAPPERS \
-	MyProject_Source_MyProject_MyProjectGameMode_h_21_INCLASS \
-	MyProject_Source_MyProject_MyProjectGameMode_h_21_STANDARD_CONSTRUCTORS \
+	MyProject_Source_MyProject_MyProjectGameMode_h_22_PRIVATE_PROPERTY_OFFSET \
+	MyProject_Source_MyProject_MyProjectGameMode_h_22_SPARSE_DATA \
+	MyProject_Source_MyProject_MyProjectGameMode_h_22_RPC_WRAPPERS \
+	MyProject_Source_MyProject_MyProjectGameMode_h_22_INCLASS \
+	MyProject_Source_MyProject_MyProjectGameMode_h_22_STANDARD_CONSTRUCTORS \
 public: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 
 
-#define MyProject_Source_MyProject_MyProjectGameMode_h_21_GENERATED_BODY \
+#define MyProject_Source_MyProject_MyProjectGameMode_h_22_GENERATED_BODY \
 PRAGMA_DISABLE_DEPRECATION_WARNINGS \
 public: \
-	MyProject_Source_MyProject_MyProjectGameMode_h_21_PRIVATE_PROPERTY_OFFSET \
-	MyProject_Source_MyProject_MyProjectGameMode_h_21_SPARSE_DATA \
-	MyProject_Source_MyProject_MyProjectGameMode_h_21_RPC_WRAPPERS_NO_PURE_DECLS \
-	MyProject_Source_MyProject_MyProjectGameMode_h_21_INCLASS_NO_PURE_DECLS \
-	MyProject_Source_MyProject_MyProjectGameMode_h_21_ENHANCED_CONSTRUCTORS \
+	MyProject_Source_MyProject_MyProjectGameMode_h_22_PRIVATE_PROPERTY_OFFSET \
+	MyProject_Source_MyProject_MyProjectGameMode_h_22_SPARSE_DATA \
+	MyProject_Source_MyProject_MyProjectGameMode_h_22_RPC_WRAPPERS_NO_PURE_DECLS \
+	MyProject_Source_MyProject_MyProjectGameMode_h_22_INCLASS_NO_PURE_DECLS \
+	MyProject_Source_MyProject_MyProjectGameMode_h_22_ENHANCED_CONSTRUCTORS \
 private: \
 PRAGMA_ENABLE_DEPRECATION_WARNINGS
 

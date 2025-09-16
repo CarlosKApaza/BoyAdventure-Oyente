@@ -140,3 +140,4 @@ void AMyProjectCharacter::MoveRight(float Value)
 		AddMovementInput(Direction, Value);
 	}
 }
+
